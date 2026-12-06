@@ -1,4 +1,4 @@
-# Task 5: Student Course Registration System
+# Task 1: Student Course Registration System
 
 A console-based Java application (CodSoft Internship Task 5).
 
